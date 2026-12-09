@@ -1,0 +1,13 @@
+# Auth API Endpoints (`/api/v1/auth`)
+- `POST /register`
+- `POST /login`
+- `POST /refresh`
+- `POST /logout`
+- `POST /logout-all`
+- `GET /me`
+- `POST /verify-email`
+- `POST /resend-verification`
+- `POST /forgot-password`
+- `POST /reset-password`
+- `GET /sessions`
+- `DELETE /sessions/:sessionId`
